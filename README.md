@@ -1,5 +1,9 @@
 # Resume Screening System (ATS)
 
+🔗 Live Demo: https://resume-screening-system-1818.streamlit.app/
+
+📂 GitHub Repository: https://github.com/anshRaj18/Resume-Screening-System
+
 An AI-powered Resume Screening System that automatically evaluates resumes against a Job Description (JD) using Natural Language Processing (NLP) techniques.
 
 The system extracts text from PDF resumes, identifies relevant skills, calculates resume-job matching scores, highlights missing skills, and ranks candidates based on their suitability for a role.
