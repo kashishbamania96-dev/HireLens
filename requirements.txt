@@ -3,5 +3,7 @@ pdfplumber
 pandas
 numpy
 scikit-learn
+scipy
+joblib
 nltk
 openpyxl
